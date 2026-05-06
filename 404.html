@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <script>
+    var path = window.location.pathname;
+    var repo = '/bellashinestudio88';
+    var page = path.replace(repo, '').replace(/^\//, '').split('/')[0];
+    if (page && page !== '') {
+      window.location.replace(repo + '/' + page + '/index.html');
+    } else {
+      window.location.replace(repo + '/index.html');
+    }
+  </script>
+</head>
+<body></body>
+</html>
